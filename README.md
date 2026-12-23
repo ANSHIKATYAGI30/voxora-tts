@@ -1,6 +1,6 @@
 # Voxora — Text-to-Speech Studio
 
-Voxora is a modern web-based Text-to-Speech studio featuring neural multi-language voices, adjustable speaking speed and pitch, a real-time sound-wave visualizer, MP3 playback and downloads, and SQLite-backed speech history.
+Voxora is a web-based Text-to-Speech studio featuring neural multi-language voices, adjustable speaking speed and pitch, a real-time sound-wave visualizer, MP3 playback and downloads, and SQLite-backed speech history.
 
 ## Project Structure
 
