@@ -1,0 +1,6 @@
+{
+  "name": "Voxora",
+  "description": "A modern Text-to-Speech studio with neural voices, adjustable speed and pitch, live waveform playback, MP3 downloads, and SQLite speech history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

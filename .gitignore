@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*credentials*.json
+
+# Local runtime data & audio cache
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.mp3
+*.wav
+
+# Optional local Piper models (large binary assets)
+models/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+.vercel/
