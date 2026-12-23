@@ -48,23 +48,11 @@ voxora/
 └── README.md
 ```
 
-## Text-to-Speech Engine & Vercel Compatibility
-
-No Google Cloud billing account, API keys, or paid subscriptions are required.
-
-### Why Piper TTS is optional (local only) instead of the Vercel default
-
-Piper TTS produces high-quality offline speech, **but bundling it reliably in Vercel Serverless Functions is not viable**:
-
-- Piper requires a native runtime binary plus `espeak-ng` data (~20–40 MB) and separate `.onnx` voice models (~60–115 MB per voice).
-- Vercel Python serverless functions enforce a **250 MB unzipped deployment limit** (and do not include `ffmpeg` by default for WAV-to-MP3 conversion).
-
 ### Chosen Vercel-compatible engine: `edge-tts` (default)
 
 - `TTS_ENGINE=edge` uses `edge-tts>=7.3.0` on the Flask backend.
 - Outputs **native 24 kHz MP3 audio** (no WAV-to-MP3 conversion step needed).
 - Supports **adjustable speaking speed and pitch** across 12 curated languages and 26 neural voices.
-- Tiny Python dependency footprint that fits comfortably within Vercel's serverless limits.
 - *Trade-off:* `edge-tts` connects to Microsoft Edge's public Read Aloud endpoint (unofficial; no SLA for commercial workloads).
 
 ### Optional Local Piper Setup (`TTS_ENGINE=piper`)
